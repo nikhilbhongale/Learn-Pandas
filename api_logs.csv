@@ -1,0 +1,9 @@
+endpoint,response_time,status
+/login,120,success
+/payment,450,fail
+/login,98,success
+/profile,200,success
+/payment,510,fail
+/login,110,success
+/profile,180,success
+/payment,470,fail
